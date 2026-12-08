@@ -205,7 +205,7 @@ Feature importance indicates how the model used variables to make predictions; i
 
 #### &#x20;**Power BI Dashboard**
 
-
+![Credit Risk Power BI Dashboard](Dashboard/dashboard-preview.png)
 
 The interactive dashboard includes:
 
