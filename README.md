@@ -57,7 +57,8 @@ The target variable indicates whether a loan was classified as default.
 
 
 
-\*\*Dataset source:\*\* Add the original dataset source and link here before publishing. Check the dataset's license and terms before uploading the raw CSV to GitHub.
+\*\*Dataset source:\*\* 
+**Dataset note:** The dataset used in this project is a publicly available credit-risk dataset. The original source and redistribution license are being verified. The raw dataset is not included in this repository.
 
 
 
